@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300">
+<rect width="1100" height="300" fill="#0a1628"/>
+<g font-family="Verdana,sans-serif" font-size="19" fill="#ffffff" text-anchor="middle">
+<rect x="30" y="105" width="200" height="90" rx="14" fill="#12294d"/><text x="130" y="145">Courier CSV</text><text x="130" y="172" font-size="15" fill="#c9d6ea">any panel export</text>
+<rect x="300" y="105" width="200" height="90" rx="14" fill="#12294d"/><text x="400" y="145">Normalise</text><text x="400" y="172" font-size="15" fill="#c9d6ea">status · dates · zones</text>
+<rect x="570" y="105" width="200" height="90" rx="14" fill="#7a5c00"/><text x="670" y="145">SLA classify</text><text x="670" y="172" font-size="15" fill="#ffe9a8">overdue · stuck · at-risk</text>
+<rect x="840" y="105" width="230" height="90" rx="14" fill="#12294d"/><text x="955" y="145">Report + drafts</text><text x="955" y="172" font-size="15" fill="#c9d6ea">EN/BN · JSON · strict exit</text>
+<g stroke="#d4af37" stroke-width="4"><path d="M232 150 H296"/><path d="M502 150 H566"/><path d="M772 150 H836"/></g>
+<text x="550" y="60" font-size="24" font-weight="bold">Parcel SLA Guard — flow</text>
+<text x="550" y="255" font-size="15" fill="#c9d6ea">100% offline · no courier API · your promise, your thresholds</text></g></svg>
