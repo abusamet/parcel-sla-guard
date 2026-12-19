@@ -1,0 +1,16 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="parcel-sla-guard"
+version="0.1.0"
+description="Offline courier parcel aging and SLA breach detection for Bangladesh F-commerce sellers"
+readme="README.md"
+license={text="MIT"}
+authors=[{name="Abu Samet Ibna Haque"}]
+requires-python=">=3.9"
+keywords=["bangladesh","f-commerce","courier","sla","cod","ecommerce"]
+[project.scripts]
+parcel-sla-guard="parcel_sla_guard.cli:main"
+[tool.setuptools.packages.find]
+where=["src"]
