@@ -1,0 +1,6 @@
+parcel_id,courier,zone,dispatched_at,status,last_update_at,delivered_at,cod_amount
+DEMO-001,Steadfast,inside_dhaka,2026-12-15,delivered,2026-12-16,2026-12-16,1250
+DEMO-002,Pathao,inside_dhaka,2026-12-14,in transit,2026-12-15,,2400
+DEMO-003,RedX,outside_dhaka,2026-12-16,out for delivery,2026-12-19,,980
+DEMO-004,Steadfast,remote,2026-12-10,returning,2026-12-18,,3100
+DEMO-005,Pathao,suburban,2026-12-18,at hub,2026-12-19,,760
